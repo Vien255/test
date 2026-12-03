@@ -1,0 +1,6 @@
+{
+  "name": "DomainCheck - Kiểm Tra Tên Miền",
+  "description": "Trang web đơn giản giúp kiểm tra kết nối tên miền tùy chỉnh, giao thức HTTPS và tra cứu bản ghi DNS trực tiếp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
